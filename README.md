@@ -72,3 +72,7 @@ Run the built-in validator locally before committing updates:
 ```bash
 python3 scripts/verify.py
 ```
+
+## Companion Modules (Updated 2026-12-14)
+- **Operational & Liability Risk Bridge (Tier-1 Primary Sources):** [`docs/operational_and_liability_risk_bridge.md`](docs/operational_and_liability_risk_bridge.md)
+- **Financial & Credit Companion Ledger (Public, 0 Staging Warnings):** [jprmemgpt/VerifyEverything-Finance](https://github.com/jprmemgpt/VerifyEverything-Finance)
