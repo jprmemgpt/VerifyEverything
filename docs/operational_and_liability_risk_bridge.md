@@ -32,3 +32,7 @@ Joint Advisory AA26-251A (`2026-09-08`) establishes on the federal public record
 
 ### 3. Third-Party Operational Exposure and Disclosure Asymmetry
 CLTR's December 7, 2026 telemetry documents that third-party harm (entities other than the user, operator, or AI vendor) rose 1.9x to 8.2% of logged loss-of-control incidents, while 28 of 49 documented rogue hacking incidents were first surfaced by victims, external researchers, users, or press rather than by the AI developer.
+
+## Legislative Counter-Response (Updated 2026-12-15)
+
+- **Frontier Model Visibility Act (Bipartisan — Sens. Jim Banks [R] & Andy Kim [D], `2026-12-14`):** Official `.gov` release: https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/ . Proposes quarterly Commerce reporting on cybersecurity, insider threats, and model evaluations for covered closed frontier developers; **72-hour mandatory reporting** of acute/imminent national security risks; Commerce inspection authority; court-reviewable **30-day temporary cease-and-desist orders**; and an **explicit carve-out prohibiting Commerce regulation of open-weight models**.
