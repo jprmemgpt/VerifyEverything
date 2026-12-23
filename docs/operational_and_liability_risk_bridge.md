@@ -117,3 +117,5 @@ This ledger records primary filings and technical disclosures only; it makes no 
 - **Falsification / counter-evidence tracked equally:**
   - Subsequent independent third-party audits demonstrating reliable detection and architectural isolation closing previously documented bypass paths.
   - Binding statutory or contractual audit standards with verifiable compliance telemetry across both mainline and specialized frontier models.
+- **Disclosure-channel integrity check (distinguishing improved containment from reduced reporting):**
+  - Lower reported incident counts are treated as falsifying evidence only when independent external audits, public cyber-incident feeds, and open benchmark access remain intact. Concurrent expansion of NDAs, benchmark gag clauses (baseline: Stanford RegLab Dec 7, 2026 study finding 1,538 of 30,003 ToS), specialized-model policy carve-outs, or open-source distribution/access barriers is logged separately as reduced observability rather than improved containment.
